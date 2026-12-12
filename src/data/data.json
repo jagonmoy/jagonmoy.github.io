@@ -62,7 +62,7 @@
       "experience1": {
         "position": "Software Engineer II",
         "company": "Cefalo Bangladesh Limited",
-        "duration": "January 2026 - Present",
+        "duration": "February 2026 - Present",
         "location": "Dhaka, Bangladesh",
         "technologies": "TypeScript, NATS, Claude Code, MCP",
         "bulletPoints": [
@@ -73,7 +73,7 @@
       "experience2": {
         "position": "Software Engineer I",
         "company": "Cefalo Bangladesh Limited",
-        "duration": "July 2024 - December 2025",
+        "duration": "July 2024 - January 2026",
         "location": "Dhaka, Bangladesh",
         "technologies": "TypeScript, Next.js, Nest.js, BullMQ, Redis, Sanity, MJML, MUX, Imgix",
         "bulletPoints": [
